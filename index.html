@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>هايفر كيو ار — نسخة مبسطة</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --dark: #083b2c;
+  }
+  *{box-sizing:border-box}
+  html,body{
+    height:100%; 
+    margin:0; 
+    font-family: 'Cairo', sans-serif; 
+    background:linear-gradient(90deg,#cff7ea 0%, #8ef0c9 40%, #6de9b4 100%);
+  }
+
+  .hero{
+    position:relative;
+    min-height:100vh;
+    max-width:1400px;
+    margin:0 auto;
+    padding:40px 32px;
+    overflow:hidden;
+  }
+
+  .brand{
+    position:absolute;
+    top:26px;
+    left:32px;
+    color: var(--dark);
+    font-weight:600;
+    font-size:20px; /* كبرنا شوي */
+    opacity:0.95;
+    letter-spacing:0.6px;
+    z-index:20;
+  }
+
+  .logo{
+    position:absolute;
+    top:20px;
+    right:30px;
+    width:70px;   /* كبرنا الشعار */
+    height:70px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:20;
+  }
+  .logo img{ 
+    width:100%; 
+    height:100%; 
+    object-fit:contain; 
+    display:block; 
+  }
+
+  .content-row{
+    display:grid;
+    grid-template-columns: 52% 46%;
+    align-items:center;
+    gap:2%;
+    margin-top:60px;
+  }
+
+  .left{
+    color:var(--dark);
+    text-align:right;
+  }
+
+  .title img{
+    max-width:340px; /* كبرنا صورة هايفر كيو ار */
+    height:auto;
+    display:block;
+    margin-bottom:18px;
+  }
+
+  .lead{
+    color: #0b5e48;
+    font-size:19px;
+    line-height:1.9;
+    margin-top:18px;
+    opacity:0.98;
+  }
+  .lead + .lead{ margin-top:12px; }
+
+  .right{
+    position:relative;
+    display:flex;
+    justify-content:center;
+  }
+  .hand-phone{
+    width:min(420px,46vw);
+    max-width:460px;
+    z-index:6;
+    -webkit-user-drag:none;
+    margin-top:-30px;
+    transform: translateX(-80px); /* ثابتة لليسار */
+  }
+  .hand-phone img{ display:block; width:100%; height:auto; }
+
+  @media (max-width:980px){
+    .content-row{ grid-template-columns: 1fr; margin-top:50px; }
+    .left{ order:2; text-align:center; padding-top:24px; }
+    .right{ order:1; display:flex; justify-content:center; }
+    .hand-phone{ transform:none; }
+  }
+
+  @media (max-width:420px){
+    .title img{ max-width:220px; } /* برضه تكبير على الموبايل */
+    .lead{ font-size:16px; line-height:1.7; }
+  }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="brand">HyverQr™</div>
+    <div class="logo"><img src="favicon_16x16@2x[1].png" alt="logo"></div>
+
+    <div class="content-row">
+      <div class="left">
+        <div class="title">
+          <img src="7777.png" alt="شعار هايفر كيو ار">
+        </div>
+        <p class="lead">أنشئ تجربة طلب ودفع ذكية خلال دقائق مع الحل الشامل لرقمنة قوائم الطعام، إدارة الطلبات، وتحــصيل المدفوعات بكفاءة.</p>
+        <p class="lead">كل شيء أصبح أبسط، أسرع، وأكثر تنظيمًا... لأن راحتك ورضا عملائك هم أولويتنا.</p>
+      </div>
+
+      <div class="right">
+        <div class="hand-phone">
+          <img src="لقطة شاشة 2025-09-05 201758.png" alt="hand with phone">
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
